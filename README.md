@@ -20,15 +20,16 @@ I build validated datasets, BI dashboards, and predictive models that business t
 
 ### SQL & BI
 
-1. **[claims-financial-intelligence-platform](https://github.com/ramireddy-devireddy/claims-financial-intelligence-platform)** — One validated claims dataset across SQL Server + SAP. *Reporting accuracy & decision speed +40%, manual prep −30%.*
-2. **[operations-bi-dashboards-powerbi](https://github.com/ramireddy-devireddy/operations-bi-dashboards-powerbi)** — Production, inventory & order dashboards on validated data. *ServiceNow bottlenecks −20%.*
-3. **[bi-dashboards-kpi-management-reporting](https://github.com/ramireddy-devireddy/bi-dashboards-kpi-management-reporting)** — Definition-first KPI dashboards for management reporting at UBS.
+1. **[claims-cycle-time-analysis](https://github.com/ramireddy-devireddy/claims-cycle-time-analysis)** — Public reproducible sample: 12,000 synthetic claims with SQL + Python. *Incomplete documents: 24d vs 13d median cycle.*
+2. **[claims-financial-intelligence-platform](https://github.com/ramireddy-devireddy/claims-financial-intelligence-platform)** — One validated claims dataset across SQL Server + SAP. *Reporting accuracy & decision speed +40%, manual prep −30%.*
+3. **[operations-bi-dashboards-powerbi](https://github.com/ramireddy-devireddy/operations-bi-dashboards-powerbi)** — Production, inventory & order dashboards on validated data. *ServiceNow bottlenecks −20%.*
+4. **[bi-dashboards-kpi-management-reporting](https://github.com/ramireddy-devireddy/bi-dashboards-kpi-management-reporting)** — Definition-first KPI dashboards for management reporting at UBS.
 
 ### Python, Automation & ML
 
-4. **[predictive-scoring-anomaly-detection](https://github.com/ramireddy-devireddy/predictive-scoring-anomaly-detection)** — Behavioral feature engineering for early delinquency detection. *Detection +15%.*
-5. **[reporting-automation-python](https://github.com/ramireddy-devireddy/reporting-automation-python)** — The manual reporting cycle, codified. *Turnaround −20%, documentation accuracy held at 100%.*
-6. **[llm-summarization-rag](https://github.com/ramireddy-devireddy/llm-summarization-rag)** — Extraction-first LLM drafting with RAG, evaluated against manual summaries.
+5. **[predictive-scoring-anomaly-detection](https://github.com/ramireddy-devireddy/predictive-scoring-anomaly-detection)** — Behavioral feature engineering for early delinquency detection. *Detection +15%.*
+6. **[reporting-automation-python](https://github.com/ramireddy-devireddy/reporting-automation-python)** — The manual reporting cycle, codified. *Turnaround −20%, documentation accuracy held at 100%.*
+7. **[llm-summarization-rag](https://github.com/ramireddy-devireddy/llm-summarization-rag)** — Extraction-first LLM drafting with RAG, evaluated against manual summaries.
 
 ## Certifications
 
